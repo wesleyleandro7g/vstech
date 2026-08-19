@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-MQ6WGBHN');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VSTECH Informática - Soluções em Tecnologia</title>
+    <meta name="description" content="Soluções em tecnologia para notebooks, computadores e celulares. Diagnóstico rápido, serviço eficiente e garantia de qualidade. Fale com um especialista!">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./assets/favicon/site.webmanifest">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D1117; /* Quase preto, mais suave que o preto puro */
+            color: #E6EDF3;
+        }
+        .vstech-green {
+            color: #238636;
+        }
+        .bg-vstech-green {
+            background-color: #238636;
+        }
+        .hover\:bg-vstech-green-dark:hover {
+            background-color: #2ea043;
+        }
+        .border-vstech-green {
+            border-color: #238636;
+        }
+        .hero-gradient {
+            background: radial-gradient(ellipse at top, rgba(35, 134, 54, 0.15), transparent 70%),
+                        radial-gradient(ellipse at bottom, rgba(35, 134, 54, 0.1), transparent 80%);
+        }
+        /* Estilos para animação de scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Animação de rotação para o logo */
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .rotating-text-svg {
+            animation: spin 25s linear infinite;
+        }
+
+        @keyframes infinite-scroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+        .animate-infinite-scroll {
+            animation: infinite-scroll 40s linear infinite;
+            display: flex;
+        }
+        .overflow-hidden-mask {
+            -webkit-mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+            mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+        }
+        .overflow-bottom-mask {
+            -webkit-mask-image: linear-gradient(to bottom, #000 20%, #000 70%, transparent);
+            mask-image: linear-gradient(to bottom, #000 20%, #000 70%, transparent);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQ6WGBHN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Configuração do WhatsApp -->
+    <script>
+        const whatsappNumber = "556993419933";
+        const whatsappMessage = "Olá! Vim pelo site da VSTECH e gostaria de um orçamento.";
+        const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+    </script>
+
+    <!-- CABEÇALHO -->
+    <header class="bg-[#0D1117]/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-3">
+                <img src="./assets/VSTECH_TEXT.svg" alt="" class="h-4 w-auto">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#servicos" class="text-gray-400 hover:text-white transition-colors duration-300">Serviços</a>
+                <a href="#diferenciais" class="text-gray-400 hover:text-white transition-colors duration-300">Diferenciais</a>
+                <a href="#faq" class="text-gray-400 hover:text-white transition-colors duration-300">FAQ</a>
+            </nav>
+            <a href="#" onclick="window.open(whatsappLink, '_blank')" class="bg-vstech-green hover:bg-vstech-green-dark text-white font-semibold py-2 px-5 rounded-lg transition-all duration-300 transform hover:scale-105">
+                Fazer Orçamento
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO HERO -->
+        <section id="home" class="min-h-screen pt-32 pb-12 flex items-center relative overflow-hidden hero-gradient">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <!-- LOGO GIRATÓRIO -->
+                    <div class="relative w-48 h-48 md:w-56 md:h-56 mx-auto mb-10 reveal">
+                        <!-- SVG do texto giratório -->
+                        <svg class="w-full h-full rotating-text-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs>
+                                <path id="circlePath" d="M 50, 50 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0" />
+                            </defs>
+                            <text font-family="Inter, sans-serif" font-size="10" font-weight="500" letter-spacing="0.5" fill="#6E7681">
+                                <textPath xlink:href="#circlePath" startOffset="50%" text-anchor="middle">
+                                    VSTECH INFORMÁTICA • VSTECH INFORMÁTICA •
+                                </textPath>
+                            </text>
+                        </svg>
+                        <!-- Logo estático no centro -->
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <img src="./assets/VSTECH_LOGO.svg" alt="vstech logo" class="h-20 w-auto">
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center mb-4 reveal bg-white/5 border border-white/10 w-fit mx-auto rounded-full">
+                        <span class="bg-vstech-green/10 text-vstech-green text-sm font-medium px-4 py-1 rounded-full flex items-center">
+                            <ion-icon name="ribbon" class="h-5 w-5 mr-2"></ion-icon>
+                            Atendimento Premium
+                        </span>
+                    </div>
+
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-300 mb-6 leading-tight reveal" style="transition-delay: 150ms;">
+                        Seu Equipamento Parou? Nós Resolvemos!
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 reveal" style="transition-delay: 300ms;">
+                        Somos especialistas em reparo de <span class="text-white font-medium">notebooks, celulares e computadores</span> com alta precisão. Diagnóstico rápido, serviço eficiente e garantia de qualidade.
+                    </p>
+                    <div class="reveal" style="transition-delay: 450ms;">
+                        <a href="#" onclick="window.open(whatsappLink, '_blank')" class="bg-vstech-green hover:bg-vstech-green-dark text-white font-bold text-lg py-4 px-10 rounded-lg transition-all duration-300 transform hover:scale-105 inline-block shadow-lg shadow-green-900/40">
+                            Fale com um Especialista
+                        </a>
+                    </div>
+                </div>
+                <div class="relative mt-12">
+                    <div class="w-full overflow-hidden-mask">
+                        <div class="flex w-[140rem] animate-infinite-scroll">
+                            <img src="./assets/img1.jpg" alt="Cliente 1" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img2.jpg" alt="Cliente 2" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img3.jpg" alt="Cliente 3" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img4.jpg" alt="Cliente 4" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img5.jpg" alt="Cliente 5" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img6.jpg" alt="Cliente 6" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img8.jpg" alt="Cliente 8" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img9.jpg" alt="Cliente 9" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img10.jpg" alt="Cliente 10" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/IMG_7630.jpg" alt="Cliente 7" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img2.jpg" alt="Cliente 2" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img5.jpg" alt="Cliente 5" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img1.jpg" alt="Cliente 1" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                            <img src="./assets/img6.jpg" alt="Cliente 6" class="w-56 h-auto mx-4 rounded-lg flex-shrink-0">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SERVIÇOS -->
+        <section id="servicos" class="py-20 min-h-screen flex flex-col justify-center">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <div class="flex justify-center mb-4 reveal bg-white/5 border border-white/10 w-fit mx-auto rounded-full">
+                        <span class="bg-vstech-green/10 text-vstech-green text-sm font-medium px-4 py-1 rounded-full flex items-center">
+                            <ion-icon name="diamond-outline" class="h-5 w-5 mr-2"></ion-icon>
+                            Especialidades
+                        </span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 reveal">Nossas Especialidades</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto reveal" style="transition-delay: 150ms;">Soluções completas para manter seus dispositivos sempre em perfeito funcionamento.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-gradient-to-r from-[#238636] to-[#38a6ff] rounded-xl max-w-4xl mx-auto reveal">
+                        <div class="bg-[#161B22] border border-gray-800 rounded-xl p-8 h-full transform -translate-y-2 translate-x-2">
+                            <div class="bg-gray-800/50 border border-gray-700 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                                <ion-icon name="hardware-chip-outline" class="h-8 w-8 text-vstech-green"></ion-icon>
+                            </div>
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Serviços em Placas e Carcaças</h3>
+                            <p class="text-gray-400">Especialistas em recuperação de placas-mãe e carcaças de notebooks. Soluções precisas para problemas complexos.</p>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-gradient-to-r from-[#238636] to-[#38a6ff] rounded-xl max-w-4xl mx-auto reveal" style="transition-delay: 150ms;">
+                         <div class="bg-[#161B22] border border-gray-800 rounded-xl p-8 h-full transform -translate-y-2 translate-x-2">
+                            <div class="bg-gray-800/50 border border-gray-700 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                                <ion-icon name="laptop-outline" class="h-8 w-8 text-vstech-green"></ion-icon>
+                            </div>
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Manutenção e Montagem</h3>
+                            <p class="text-gray-400">Manutenção preventiva, formatação, limpeza completa e montagem de PCs personalizados para trabalho ou jogos.</p>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-gradient-to-r from-[#238636] to-[#38a6ff] rounded-xl max-w-4xl mx-auto reveal" style="transition-delay: 150ms;">
+                        <div class="bg-[#161B22] border border-gray-800 rounded-xl p-8 h-full transform -translate-y-2 translate-x-2">
+                            <div class="bg-gray-800/50 border border-gray-700 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                                <ion-icon name="rocket-outline" class="h-8 w-8 text-vstech-green"></ion-icon>
+                            </div>
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Upgrades de Performance</h3>
+                            <p class="text-gray-400">Deixe sua máquina mais rápida! Instalação de SSD, aumento de memória RAM e otimização de sistema.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SEÇÃO DIFERENCIAIS -->
+        <section id="diferenciais" class="py-20 bg-[#161B22] border-y border-gray-800 min-h-screen flex justify-center hero-gradient">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="reveal" style="transition-delay: 150ms;">
+                    <div class="w-full flex items-center justify-center text-gray-500">
+                        <img src="./assets/expert2.png" alt="" class="object-cover w-full rounded-lg">
+                    </div>
+                </div>
+                <div class="reveal">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Por que escolher a <span class="vstech-green">VSTECH</span>?</h2>
+                    <p class="text-lg text-gray-400 mb-8">Nossa filosofia é simples: "Zelo pelo seu equipamento". Isso se reflete em cada etapa do nosso trabalho, da análise inicial à entrega do aparelho 100% funcional.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-vstech-green/10 text-vstech-green p-3 rounded-full"><ion-icon name="shield-checkmark-outline" class="h-6 w-6"></ion-icon></div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-white">Diagnóstico Transparente</h4>
+                                <p class="text-gray-400">Avaliamos seu aparelho e explicamos exatamente qual é o problema e como vamos resolver.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-vstech-green/10 text-vstech-green p-3 rounded-full"><ion-icon name="flash-outline" class="h-6 w-6"></ion-icon></div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-white">Agilidade no Serviço</h4>
+                                <p class="text-gray-400">Sabemos que você precisa do seu equipamento. Por isso, otimizamos nossos processos para entregar o serviço no menor tempo possível.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal mt-12" style="transition-delay: 450ms;">
+                        <a href="#" onclick="window.open(whatsappLink, '_blank')" class="bg-vstech-green hover:bg-vstech-green-dark text-white font-bold text-lg py-4 px-10 w-full md:w-auto text-center rounded-lg transition-all duration-300 transform hover:scale-105 inline-block shadow-lg shadow-green-900/40">
+                            Solicitar Orçamento
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE SERVIÇOS DETALHADOS (MODIFICADA) -->
+        <section id="detalhes-servicos" class="py-20 bg-[#161B22] border-y border-gray-800">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <div class="flex justify-center mb-4 reveal bg-white/5 border border-white/10 w-fit mx-auto rounded-full">
+                        <span class="bg-vstech-green/10 text-vstech-green text-sm font-medium px-4 py-1 rounded-full flex items-center">
+                            <ion-icon name="construct-outline" class="h-5 w-5 mr-2"></ion-icon>
+                            Serviços
+                        </span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 reveal">Nossos Serviços em Detalhes</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto reveal" style="transition-delay: 150ms;">Cobertura completa para todas as necessidades do seu equipamento.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Serviço 1: Montagem de PC Gamer -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden">
+                        <img src="./assets/72cfe4c8-8b9b-424f-a4d8-35bd71a5a1d7.jpg" alt="Montagem de PC Gamer" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Montagem de PC Gamer</h3>
+                            <p class="text-gray-400">Montamos o PC Gamer dos seus sonhos, com as melhores peças e desempenho otimizado.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 2: Recuperação de carcaça -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 100ms;">
+                        <img src="./assets/reparo-carcaca.jpeg" alt="Recuperação de carcaça" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Recuperação de carcaça</h3>
+                            <p class="text-gray-400">Recuperamos a carcaça do seu dispositivo, garantindo que ele fique como novo.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 3: Limpeza -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 200ms;">
+                        <img src="./assets/IMG_4521.jpeg" alt="Limpeza de Notebook e PC" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Limpeza de Notebook e PC</h3>
+                            <p class="text-gray-400">Evite o superaquecimento. Limpeza interna completa e aplicação de pasta térmica de alta performance.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 4: Reparo Eletrônico de Placas -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 300ms;">
+                        <img src="./assets/402AEA25-C8C7-4C39-A560-2C0425F6A0E6.JPG" alt="Reparo Eletrônico de Placas" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Reparo Eletrônico de Placas</h3>
+                            <p class="text-gray-400">Realizamos reparos em placas-mãe, placas de vídeo e outros componentes eletrônicos com precisão e qualidade.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 5: Troca de tela Notebook -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 400ms;">
+                        <img src="./assets/IMG_5431.jpg" alt="Troca de tela Notebook" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Troca de tela Notebook</h3>
+                            <p class="text-gray-400">Substituímos a tela do seu notebook por uma nova, garantindo qualidade e durabilidade.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 6: Troca de teclado Notebook -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 500ms;">
+                        <img src="./assets/IMG_3937.jpg" alt="Troca de teclado Notebook" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Troca de teclado Notebook</h3>
+                            <p class="text-gray-400">Trocamos o seu teclado com falhas devolvendo a funcionalidade original do equipamento.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 7: Placa de Vídeo -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 500ms;">
+                        <img src="./assets/IMG_2417.jpg" alt="Placa de Vídeo" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Placa de Vídeo</h3>
+                            <p class="text-gray-400">Revisamos sua placa de vídeo garantindo uma vida útil maior e um melhor desempenho em jogos e tarefas de renderização.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 8: Manutenção em carregador de Notebook -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 500ms;">
+                        <img src="./assets/6E35DD1B-F118-47D9-A29D-4CD51ADBB0FA.jpg" alt="Manutenção em carregador de Notebook" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Manutenção em carregador de Notebook</h3>
+                            <p class="text-gray-400">Realizamos a manutenção no carregador do seu notebook, garantindo que você possa utilizá-lo sem interrupções.</p>
+                        </div>
+                    </div>
+                    <!-- Serviço 9: Venda de seminovos -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-xl transform hover:-translate-y-2 transition-transform duration-300 reveal overflow-hidden" style="transition-delay: 500ms;">
+                        <img src="./assets/IMG_4554.jpg" alt="Venda de seminovos" class="w-full h-[420px] object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3 text-white">Venda de seminovos</h3>
+                            <p class="text-gray-400">Oferecemos uma seleção de notebooks seminovos, testados e com garantia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO FAQ -->
+        <section id="faq" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <div class="flex justify-center mb-4 reveal bg-white/5 border border-white/10 w-fit mx-auto rounded-full">
+                        <span class="bg-vstech-green/10 text-vstech-green text-sm font-medium px-4 py-1 rounded-full flex items-center">
+                            <ion-icon name="help-outline" class="h-5 w-5 mr-2"></ion-icon>
+                            FAQ
+                        </span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 reveal">Dúvidas Frequentes</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto reveal" style="transition-delay: 150ms;">Respostas para as perguntas mais comuns de nossos clientes.</p>
+                </div>
+                <div class="max-w-3xl mx-auto space-y-4" id="faq-accordion">
+                    <!-- Item 2 -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-lg reveal">
+                         <button class="w-full flex justify-between items-center text-left p-6 font-semibold text-lg text-white faq-question">
+                            <span>Vocês oferecem garantia do serviço?</span>
+                            <ion-icon name="chevron-down-outline" class="w-5 h-5 transform transition-transform duration-300"></ion-icon>
+                        </button>
+                        <div class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-400">
+                                Sim. Todos os nossos serviços possuem garantia de 90 dias, cobrindo tanto as peças substituídas quanto a mão de obra.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-lg reveal">
+                        <button class="w-full flex justify-between items-center text-left p-6 font-semibold text-lg text-white faq-question">
+                            <span>Quanto tempo demora o serviço?</span>
+                            <ion-icon name="chevron-down-outline" class="w-5 h-5 transform transition-transform duration-300"></ion-icon>
+                        </button>
+                        <div class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-400">
+                                O prazo varia conforme o problema. Serviços simples como troca de tela ou formatação podem ser feitos no mesmo dia. Casos mais complexos dependem da disponibilidade de peças, mas sempre informamos o prazo estimado junto com o orçamento.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-lg reveal">
+                        <button class="w-full flex justify-between items-center text-left p-6 font-semibold text-lg text-white faq-question">
+                            <span>Quais formas de pagamento vocês aceitam?</span>
+                            <ion-icon name="chevron-down-outline" class="w-5 h-5 transform transition-transform duration-300"></ion-icon>
+                        </button>
+                        <div class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-400">
+                                Aceitamos Pix, cartões de débito e crédito (parcelamos em até 12x, consulte condições) e dinheiro.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-lg reveal">
+                        <button class="w-full flex justify-between items-center text-left p-6 font-semibold text-lg text-white faq-question">
+                            <span>Meus dados e arquivos estarão seguros?</span>
+                            <ion-icon name="chevron-down-outline" class="w-5 h-5 transform transition-transform duration-300"></ion-icon>
+                        </button>
+                        <div class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-400">
+                                Sim. A privacidade e a segurança dos seus dados são nossa prioridade. Seguimos um protocolo rigoroso para garantir que seus arquivos permaneçam confidenciais e intactos.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-lg reveal">
+                        <button class="w-full flex justify-between items-center text-left p-6 font-semibold text-lg text-white faq-question">
+                            <span>Vocês atendem todas as marcas e modelos?</span>
+                            <ion-icon name="chevron-down-outline" class="w-5 h-5 transform transition-transform duration-300"></ion-icon>
+                        </button>
+                        <div class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-400">
+                                Trabalhamos com uma vasta gama de marcas e modelos de notebooks e computadores, incluindo Apple (MacBooks, iMacs), Dell, HP, Lenovo, Samsung, Acer, Asus, entre outros.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 7 -->
+                    <div class="bg-[#161B22] border border-gray-800 rounded-lg reveal">
+                        <button class="w-full flex justify-between items-center text-left p-6 font-semibold text-lg text-white faq-question">
+                            <span>Vocês oferecem serviço de busca e entrega?</span>
+                            <ion-icon name="chevron-down-outline" class="w-5 h-5 transform transition-transform duration-300"></ion-icon>
+                        </button>
+                        <div class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-400">
+                                Sim, oferecemos serviço de busca e entrega para sua maior comodidade em Vilhena. Entre em contato para consultar as taxas e a disponibilidade para sua região.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO ONDE ESTAMOS -->
+        <section id="onde-estamos" class="py-20 bg-[#0D1117]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <div class="flex justify-center mb-4 reveal bg-white/5 border border-white/10 w-fit mx-auto rounded-full">
+                        <span class="bg-vstech-green/10 text-vstech-green text-sm font-medium px-4 py-1 rounded-full flex items-center">
+                            <ion-icon name="map-outline" class="h-5 w-5 mr-2"></ion-icon>
+                            Localização
+                        </span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 reveal">Onde Estamos</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto reveal" style="transition-delay: 150ms;">Faça-nos uma visita! Nosso laboratório está de portas abertas para receber seu equipamento.</p>
+                </div>
+                <div class="max-w-5xl mx-auto reveal" style="transition-delay: 300ms;">
+                    <div class="aspect-w-16 aspect-h-9 bg-gray-800 border border-gray-700 rounded-xl overflow-hidden shadow-lg">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6552.178713811609!2d-60.14592392308436!3d-12.727676554955922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93b9692eb4bf77dd%3A0xcad327431fdd472f!2sVStech%20-%20Inform%C3%A1tica!5e1!3m2!1spt-BR!2sbr!4v1756650061549!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SEÇÃO DEPOIMENTOS -->
+        <section id="depoimentos" class="py-20 bg-[#161B22] border-y border-gray-800">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <div class="flex justify-center mb-4 reveal bg-white/5 border border-white/10 w-fit mx-auto rounded-full">
+                        <span class="bg-vstech-green/10 text-vstech-green text-sm font-medium px-4 py-1 rounded-full flex items-center">
+                            <ion-icon name="chatbubbles-outline" class="h-5 w-5 mr-2"></ion-icon>
+                            Depoimentos
+                        </span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 reveal">O que Nossos Clientes Dizem</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto reveal" style="transition-delay: 150ms;">A satisfação de quem confia em nosso trabalho é a nossa maior recompensa.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 overflow-bottom-mask">
+                    <!-- Depoimento 1 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjV9BsIHy1TriB11E8uMmBncZ6GcgnVVzb4NPtjGuOcsxLJvHTaScA=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Daiane Sousa</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Ótimo atendimento, transparência e custo benefício muito bom super indico."</p>
+                    </div>
+                    <!-- Depoimento 2 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 150ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjW_kdrXZy_9fYujzB6J2TQu9ueCLhpOsdIxCB42QVqZcEBS7i0=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">BioFitness</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Atendimento excelente, trabalho de qualidade."</p>
+                    </div>
+                    <!-- Depoimento 3 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjVc9Zsy0y8dmzicURUfhCsMGhD9_zuEuQvrRdsagKXthTbMZT4xQQ=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Diego Jordão Gomes</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Tive um excelente atendimento para 02 notebooks de trabalho. Preço justo, qualidade ímpar e um atendimento nota 10. Empresa de confiança!"</p>
+                    </div>
+                    <!-- Depoimento 4 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjXldHXR3xw2wLyj0mRS3GOVmcro0ecPzjPNapu5krm-9wnDdl_Y=w29-h29-p-rp-mo-ba2-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Mauricio Lacerda</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Atendimento excelente e o serviço foi muito bem feito, explicando ao cliente o que estava sendo feito. Recomendo muito!"</p>
+                    </div>
+                    <!-- Depoimento 5 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjX6qslh13ioE3Co1qqRGGlD6DJxionxqJRcTwFpfw25bGYh1IIysQ=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Ákila Ritielly</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Excelente trabalho, muito atenciosos a equipe e me entregaram com um prazo muito bom. Resolvendo meu problema e me fazendo cliente."</p>
+                    </div>
+                    <!-- Depoimento 6 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjX2i9_j10WkzNFt4tUgMG4RNLbCeHODnZshmZFJYVx3cUwupYM=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Denise Andrade</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Excelente atendimento, informações claras para as dúvidas e muita paciência com meus imprevistos … super recomendado 🥰 …"</p>
+                    </div>
+                    <!-- Depoimento 7 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjXYgS-CIhp4IcuGbOvuWsi2IZQzp-SHBc9zcTZ6xzAxHIzQS70=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Lucineia Schissel</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Atendimento de qualidade, profissional que nos transmite confiança e tranquilidade, muito satisfeita, sempre indico por que trabalham com responsabilidade e garantia."</p>
+                    </div>
+                    <!-- Depoimento 8 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjUlhCQt3nVEn_rKsWMro2gIg_mJ4Zb_UNvcNjmGtsGXvkG3tuRtfA=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">dani</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Atendimento excelente e serviço bem feito!! Tudo explicado e conversado com o cliente, muito bom"</p>
+                    </div>
+                    <!-- Depoimento 9 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjXaozJ0RyDSDUz1kQE8zzRBEMuziE6KxvfA7uH-fFwGpLlV0cZ5tQ=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Thalia Vasconcelos</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"espaço muito lindo e aconchegante com excelente atendimento! profissionais de primeira, resolveram meu problema."</p>
+                    </div>
+                    <!-- Depoimento 10 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjVJhHyZ0MFBSsCGHa_TsqEAGUBDoW5cXLsUWT8kb_8fLkApl2OuCw=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Cinthia Santos</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Ótima experiência! Serviço de excelência!!"</p>
+                    </div>
+                    <!-- Depoimento 11 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjVc2tgAIVqFVbajTP_lWf0p-ckEsVrKBhW8k0kKm24Sc6MZ0p8=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Enzo Medeiros</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Ótima experiência de serviço, entendeu o problema que tinha com meu notebook, explicou passo a passo dos testes e quais seriam os possíveis problemas e soluções. Meu problema foi resolvido e a VSTECH manteve contato pra saber se estava resolvido"</p>
+                    </div>
+                    <!-- Depoimento 12 -->
+                    <div class="bg-[#0D1117] border border-gray-800 rounded-xl p-8 transform hover:-translate-y-2 transition-transform duration-300 reveal" style="transition-delay: 300ms;">
+                        <div class="flex items-center mb-4">
+                            <img src="https://lh3.googleusercontent.com/a/ACg8ocLn9WVxXCc6Y0hg5TFlkjfzc7Km3fMigGc15PsxsVsvGinmoA=w29-h29-p-rp-mo-br100" alt="Foto do Cliente" class="w-12 h-12 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Talisson H</h4>
+                                <div class="flex items-center text-yellow-400">
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                    <ion-icon name="star" class="w-5 h-5"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-400">"Ótimo atendimento, meu pc nao tava dando imagem foram super eficaz e resolveram o problema, excelente serviço meu pc ficou 100%, qualquer outra coisa que acontecer no meu pc ou mesmo limpeza vo levar la, recomendo vstech"</p>
+                    </div>
+                </div>
+                <div class="mt-12 text-center">
+                    <a href="https://www.google.com/maps/place/VStech+-+Inform%C3%A1tica/@-12.727682,-60.143349,6014m/data=!3m1!1e3!4m18!1m9!3m8!1s0x93b9692eb4bf77dd:0xcad327431fdd472f!2sVStech+-+Inform%C3%A1tica!8m2!3d-12.7276818!4d-60.143349!9m1!1b1!16s%2Fg%2F11t81thjry!3m7!1s0x93b9692eb4bf77dd:0xcad327431fdd472f!8m2!3d-12.7276818!4d-60.143349!9m1!1b1!16s%2Fg%2F11t81thjry?hl=pt-BR&entry=ttu&g_ep=EgoyMDI1MDgzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="border-2 border-vstech-green hover:bg-vstech-green-dark text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 inline-block">
+                        Ver todas as avaliações
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CTA FINAL -->
+        <section class="py-20">
+            <div class="container mx-auto px-6 text-center reveal">
+                <div class="bg-gradient-to-r from-[#238636]/80 to-[#38a6ff]/80 p-1 rounded-xl max-w-4xl mx-auto">
+                    <div class="bg-[#161B22] p-10 md:p-16 rounded-lg">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Pronto para resolver seu problema?</h2>
+                        <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-8">
+                            Clique no botão abaixo e fale diretamente com um de nossos técnicos no WhatsApp. É rápido, fácil e sem compromisso!
+                        </p>
+                        <a href="#" onclick="window.open(whatsappLink, '_blank')" class="bg-vstech-green hover:bg-vstech-green-dark text-white font-bold text-lg py-4 px-10 rounded-lg transition-all duration-300 transform hover:scale-105 inline-block shadow-lg shadow-green-900/40">
+                            Falar com um Especialista Agora
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-[#0D1117] border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <a href="#home" class="flex justify-center items-center space-x-3 mb-4">
+                <img src="./assets/VSTECH_LOGO.svg" alt="vstech logo" class="h-6 w-auto">
+                <img src="./assets/VSTECH_TEXT.svg" alt="vstech logo" class="h-4 w-auto">
+                <!-- <svg class="h-7 w-auto" viewBox="0 0 162 162" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0L81 81L32.4 81L0 48.6V0Z" fill="#238636"/><path d="M162 0L81 81H129.6L162 48.6V0Z" fill="#238636"/><path d="M81 162L129.6 81H32.4L81 162Z" fill="#38a6ff"/></svg>
+                <span class="text-xl font-bold text-gray-400">VSTECH INFORMÁTICA</span> -->
+            </a>
+            <div class="flex justify-center space-x-6 mb-6">
+                 <a href="https://www.instagram.com/vstech.info" target="_blank" class="hover:text-white transition-colors duration-300">
+                     <span class="sr-only">Instagram</span>
+                     <ion-icon name="logo-instagram" class="w-6 h-6"></ion-icon>
+                 </a>
+            </div>
+            <p class="text-sm">&copy; <span id="currentYear"></span> Todos os direitos reservados a VSTECH Informática.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a id="whatsapp-fab" href="#" onclick="window.open(whatsappLink, '_blank')" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-16 h-16 rounded-full shadow-lg flex items-center justify-center z-50 transition-all duration-500 transform hover:scale-110 opacity-0">
+        <ion-icon name="logo-whatsapp" class="w-8 h-8"></ion-icon>
+    </a>
+
+    <script>
+        // Script para atualizar o ano no rodapé
+        document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+        // Script para o Acordeão do FAQ
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('ion-icon');
+
+                if (answer.style.maxHeight) {
+                    answer.style.maxHeight = null;
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    // Opcional: Fechar outros itens abertos
+                    document.querySelectorAll('.faq-question').forEach(q => {
+                        q.nextElementSibling.style.maxHeight = null;
+                        q.querySelector('ion-icon').style.transform = 'rotate(0deg)';
+                    });
+                    
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // Script para animações de scroll
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Opcional: parar de observar depois que for visível
+                    // revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1 // Ativa quando 10% do elemento estiver visível
+        });
+
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        // Script para o botão flutuante do WhatsApp
+        setTimeout(() => {
+            const fab = document.getElementById('whatsapp-fab');
+            if (fab) {
+                fab.classList.remove('opacity-0');
+            }
+        }, 8000);
+
+    </script>
+
+</body>
+</html>
